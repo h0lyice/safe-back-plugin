@@ -1,0 +1,11 @@
+name: SafeBack
+main: h0lyice.SafeBack.SafeBackPlugin
+version: 1.0.0
+api-version: 1.19
+commands:
+  back:
+    description: Teleport back if the previous location is safe enough.
+    usage: /back
+permissions:
+  safeback.use:
+    default: true

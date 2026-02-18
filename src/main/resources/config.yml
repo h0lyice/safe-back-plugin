@@ -1,0 +1,24 @@
+movement:
+  snapshot-distance-blocks: 6.0
+
+fall:
+  record-when-fall-distance-at-least: 8.0
+
+combat:
+  prevent-back-for-seconds: 10
+
+safety:
+  require-ground-below: true
+  ground-raytrace-max-distance: 64
+  reject-if-near-min-height: true
+  min-height-buffer: 2
+  always-reject-materials:
+    - LAVA
+    - FIRE
+    - SOUL_FIRE
+    - CAMPFIRE
+    - SOUL_CAMPFIRE
+    - MAGMA_BLOCK
+    - CACTUS
+    - SWEET_BERRY_BUSH
+    - POWDER_SNOW
